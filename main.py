@@ -24,3 +24,8 @@ def count_tasks():
     
     print("Total tasks:", count_tasks())
 add_task("A iteration task")
+
+from todo import list_tasks
+
+for task in list_tasks():
+    print(task)
