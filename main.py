@@ -21,3 +21,5 @@ def update_first_task(new_task):
 def count_tasks():
     with open("tasks.txt", "r") as f:
         return len(f.readlines())
+    
+    print("Total tasks:", count_tasks())
