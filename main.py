@@ -23,3 +23,4 @@ def count_tasks():
         return len(f.readlines())
     
     print("Total tasks:", count_tasks())
+add_task("A iteration task")
